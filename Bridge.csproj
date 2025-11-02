@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>True</UseWindowsForms>
+    <ApplicationIcon>TwoPalms.ico</ApplicationIcon>
+    <SignAssembly>True</SignAssembly>
+    <AssemblyOriginatorKeyFile>E:\sw\key\nsa02.snk</AssemblyOriginatorKeyFile>
+    <Title>BridgeBidder</Title>
+    <Version>1.25.11.1</Version>
+    <Authors>Steve Napear</Authors>
+    <Product>BridgeBidder</Product>
+    <Copyright>Steve Napear</Copyright>
+    <PackageIcon>Lightray01.jpg</PackageIcon>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <IsPublishable>False</IsPublishable>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <IsPublishable>False</IsPublishable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="TwoPalms.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\Icons\Lightray01.jpg">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="SNL">
+      <HintPath>..\..\dlls\SNL\SNL\bin\x64\Release\SNL.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
